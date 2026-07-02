@@ -1,111 +1,66 @@
-<h1 align="center">Hey 👋 I'm Emiliano "pixu" Pisu</h1>
-<h3 align="center">Senior Frontend Engineer ✨ AI Product Engineer 🎨 Design Engineer ♿️ Accessibility WCAG Advocate 🎤 Speaker 👨🏻‍🏫 Mentor 🦸‍♂️ Your friendly neighborhood interactive things nerd</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=pixu1980">
-    <img src="https://komarev.com/ghpvc/?username=pixu1980&label=Profile%20views&color=00FFFF&style=flat-square" alt="pixu1980's profile views" />
-  </a>
-</p>
+# Emiliano "pixu" Pisu
 
-## 📌 About Me
-- 🔭 I’m currently working on wcagUI and detector-js
-- 🥷 Know about my experiences pixu.dev
+**Frontend Engineer · AI Product Engineer · Design Engineer · Accessibility (WCAG) Advocate · Speaker · Mentor**
 
+Design engineer, frontend lead, mentor, and speaker translating visual ambition into resilient interfaces, scalable systems, and accessible product experiences.
 
-## 🧠 My Focus Areas
-- Product Engineering
-- Frontend Engineering
-- AI Assisted Development
-- Accessibility
+[GitHub](https://github.com/pixu1980) · [LinkedIn](https://linkedin.com/in/pixu1980/) · [Blog](https://dout.dev) · [Resume](https://pixu.dev) · [Talks](https://sessionize.com/pixu1980/)
 
+</div>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/pixu1980">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=pixu1980&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="pixu1980's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=pixu1980&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="pixu1980's GitHub Streak" width="49%" />
-</p>
+---
 
+## About
 
-## 🛠️ Languages & Tools
+I work where product thinking, frontend architecture, accessibility, and AI-assisted development meet. My sweet spot is building interfaces and tools that are polished enough for people, structured enough for teams, and boring enough to survive production.
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" alt="Rust" width="40" />
+I help teams design, build, and improve modern, accessible, high-performance digital products - from UI architecture and design systems to AI-assisted workflows and native web thinking.
 
-</p>
+> Make learning a habit.
 
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="40" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
+## Focus areas
 
-</p>
+| Area | What I do |
+| --- | --- |
+| **Frontend Engineering** | UI architecture, component systems, semantic HTML, modern CSS, JavaScript, performance |
+| **Design Engineering** | Design systems, design-to-code, accessibility-first interfaces |
+| **AI Product Engineering** | AI-assisted workflows, tools, and repeatable delivery processes |
+| **Accessibility** | WCAG audits, inclusive design, a11y mentoring |
+| **Mentoring & Speaking** | Technical guidance, community building, conference talks |
+| **Native Web** | Vanilla JS, Custom Elements, zero-dependency architectures |
 
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg" alt="Laravel" width="40" />
+## Featured repositories
 
-</p>
+| Project | Description |
+| --- | --- |
+| [dout-dev](https://github.com/pixu1980/dout-dev) | Developer publishing system - a vanilla Blog/CMS for the dev community |
+| [detector-js](https://github.com/pixu1980/detector-js) | Zero-dependency platform/environment detector (33 ★) |
+| [pix-galaxy](https://github.com/pixu1980/pix-galaxy) | Monorepo for the PixGalaxy ecosystem of vanilla web components |
+| [pi-coding-agent-extensions](https://github.com/pixu1980/pi-coding-agent-extensions) | Monorepo for pi.dev extensions |
+| [flavor-scss](https://github.com/pixu1980/flavor-scss) | Advanced SCSS framework with mixins, helpers, and grid system |
 
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
+## Speaking
 
-</p>
+I speak at conferences about CSS architecture, accessibility, vanilla web development, and AI-driven development. Topics include modern CSS, web components, accessible design systems, and engineering-first AI workflows.
 
-<h3 align="center">DevOps & Cloud</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" />
+→ [All talks on Sessionize](https://sessionize.com/pixu1980/)
 
-</p>
+## Community
 
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
+I'm a mentor, sensei, and co-host at [DevDojoIT](https://devdojo.it/), focused on frontend education, knowledge sharing, and community growth.
 
-</p>
+## Availability
 
-<p align="center">
-  <a href="https://github.com/pixu1980">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pixu1980&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
+Available for AI engineering, frontend engineering, design engineering, leadership, speaking, and mentoring. If the work needs strong UI architecture, accessible interaction design, or a durable bridge between design and implementation, [let's talk](mailto:pisuemiliano.1980@gmail.com).
 
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://linkedin.com/in/pixu1980">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://pixu.dev">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
-  </a>
-</p>
+---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
+<div align="center">
+
+*"Make learning a habit."*
+
+[GitHub Profile](https://github.com/pixu1980) · [Repositories](https://github.com/pixu1980?tab=repositories) · [Resume](https://pixu.dev)
+
+</div>
